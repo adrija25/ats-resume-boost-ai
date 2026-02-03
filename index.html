@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <title>ResumeBoost AI</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="ATS-friendly resume optimizer for global jobs">
+
+  <meta name="author" content="Adrija Choudhury">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+
+    <h1>ResumeBoost AI</h1>
+
+    <p class="subtitle">
+      ATS-Friendly Resume Optimizer for Global Jobs
+    </p>
+
+
+    <!-- Resume Input -->
+
+    <div class="box">
+
+      <h3>Your Resume</h3>
+
+      <textarea
+        id="resumeInput"
+        placeholder="Paste your resume here..."
+        spellcheck="false"
+      ></textarea>
+
+    </div>
+
+
+    <!-- Job Description -->
+
+    <div class="box">
+
+      <h3>Job Description</h3>
+
+      <textarea
+        id="jobInput"
+        placeholder="Paste job description here..."
+        spellcheck="false"
+      ></textarea>
+
+    </div>
+
+
+    <!-- Actions -->
+
+    <div class="actions">
+
+      <button id="optimizeBtn" type="button">
+        ✨ Optimize Resume
+      </button>
+
+      <button
+        id="downloadBtn"
+        type="button"
+        class="secondary hidden"
+      >
+        📄 Download PDF
+      </button>
+
+    </div>
+
+
+    <!-- Output -->
+
+    <div
+      class="box hidden"
+      id="outputBox"
+    >
+
+      <h3>Optimized Resume</h3>
+
+      <textarea
+        id="output"
+        readonly
+        spellcheck="false"
+      ></textarea>
+
+    </div>
+
+  </div>
+
+
+  <!-- PDF Export Library -->
+
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"
+    integrity="sha512-YcsIPt9a0odj4i3n9jcbC1Xz0M9xC1c2R0nZr5R2xHk6zZ0yG9zZ1bR0P6JQ1M2K8+G9Q2N1L0E2Q=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  ></script>
+
+
+  <!-- Main Logic -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
